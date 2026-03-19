@@ -1,0 +1,85 @@
+<HTML>
+
+<HEAD>
+  <title>Author management</title>
+  <META charset="utf8" />
+  <LINK rel="stylesheet" href="styles.css" />
+  <SCRIPT src="js/listAllAuthors.js" defer ></SCRIPT>
+          <STYLE>
+            .Card {
+              border: 2px solid rgb(220, 220, 220);
+              border-radius: 5px;
+              padding: 10px;
+              margin: 5px;
+              display: flex;
+              gap:10px;
+            }
+            #Content {
+                padding: 10px;
+            }
+        </STYLE>
+        
+</HEAD>
+
+<BODY>
+  <HEADER>
+    <DIV id="topbar"></DIV>
+    <DIV id="titlebox">
+      <H1 id="title">Author management</H1>
+    </DIV>
+    <NAV>
+      <DIV id="menuicon">&#9776;</DIV>
+      <UL id="menuitemlist">
+        <LI> <a href="">Author info</a> </LI>
+        <LI> <a href="">Author creation</a> </LI>
+        <LI> <a href="">Author update</a> </LI>
+        <LI> <a href="">Author removal </a> </LI>
+      </UL>
+    </NAV>
+  </HEADER>
+  <ASIDE id="sidebar">
+                    <P style="color:DarkRed">List all authors</P>
+                    <hr>
+                    <ul ID="listAllAuthors">
+                    </ul>
+ </ASIDE>
+
+<div ID="ListAuthorById" CLASS="Card" >
+                    <P style="color:DarkRed">List author by id</P>
+                    <IMG SRC="photos/listById.png" ALT="List author by id" WIDTH="70px"/>
+                    <P><A HREF="html/listAuthor.html">List by Id!</A></P>
+                          <DIV id="searchicon">&#x1F50D;</DIV>
+      <DIV id="searchbox">
+        <input name="searchbox">
+        <button>Pesquisa</button>
+      </DIV>
+                </div>
+
+<div ID="AddAuthor" CLASS="Card" display:inline >
+                    <P style="color:DarkRed">Add author</P>
+                    <IMG SRC="photos/addAuthor.png" ALT="Add Author" WIDTH="70px"/>
+                    <P><A HREF="html/AddAuthor.html">Add!</A></P>
+                </div>
+
+<div ID="UpdateAuthor" CLASS="Card" display:inline >
+                    <P style="color:DarkRed">Update author</P>
+                    <IMG SRC="photos/update.png" ALT="Update Author" WIDTH="70px"/>
+                    <P><A HREF="html/updateAuthor.html">Update!</A></P>
+                </div>
+
+<div ID="DeleteAuthor" CLASS="Card" display:inline >
+                    <P style="color:DarkRed">Delete author</P>
+                    <IMG SRC="photos/delete.png" ALT="Delete Author" WIDTH="70px"/>
+                    <P><A HREF="html/deleteAuthor.html">Delete!</A></P>
+</div>
+  </SECTION>
+  <FOOTER>
+    <div>
+      <p>E-mail: <a href="">ze@campus.fct.unl.pt</a></p>
+      <p>Telefone: +351 21 294 83 00</p>
+      <p>&nbsp;</p>
+    </div>
+  </FOOTER>
+</BODY>
+
+</HTML>
